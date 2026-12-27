@@ -1,8 +1,8 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="RAG page answers a PTO question, then declines one outside its documents"></td></tr></table>
+
 # RAG System From Scratch
 
 A complete implementation of a Retrieval-Augmented Generation (RAG) system built from scratch using Python. This project demonstrates how to solve the hallucination problem in Large Language Models by grounding them with custom knowledge.
-
-![RAG page answers a PTO question, then declines one outside its documents](docs/demo.gif)
 
 ## What is RAG?
 
