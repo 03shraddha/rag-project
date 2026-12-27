@@ -2,6 +2,8 @@
 
 A complete implementation of a Retrieval-Augmented Generation (RAG) system built from scratch using Python. This project demonstrates how to solve the hallucination problem in Large Language Models by grounding them with custom knowledge.
 
+![RAG page answers a PTO question, then declines one outside its documents](docs/demo.gif)
+
 ## What is RAG?
 
 RAG (Retrieval-Augmented Generation) is a technique that gives AI models an "open-book exam" by:
